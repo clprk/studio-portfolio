@@ -38,5 +38,9 @@ export const homeType = defineType({
       type: 'array',
       of: [{type: 'block'}],
     }),
+    defineField({
+      name: 'resumeUrl',
+      type: 'string',
+    }),
   ],
 })
