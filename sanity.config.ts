@@ -11,7 +11,7 @@ export default defineConfig({
   projectId: 'rnk0k1nk',
   dataset: 'production',
 
-  plugins: [structureTool(), visionTool(), muxInput()],
+  plugins: [structureTool(), visionTool(), muxInput({static_renditions: ['highest']})],
 
   schema: {
     types: schemaTypes,
